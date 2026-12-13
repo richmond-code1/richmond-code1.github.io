@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<!-- Mon's Kapampangan Kitchen | One-page site | Made by Richmond Christian D. Jaculbia -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon's Kapampangan Kitchen | Authentic Pampanga Cuisine</title>
+  <meta name="author" content="Richmond Christian D. Jaculbia">
+  <meta name="description" content="Mon's Kapampangan Kitchen - authentic Kapampangan food menu from Pampanga.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- STICKY NAVIGATION BAR -->
+  <header class="navbar" id="home">
+    <div class="nav-container">
+      <a href="#home" class="logo">🍲 Mon's <span>Kitchen</span></a>
+      
+      <nav class="nav-links" id="nav-links">
+        <a href="#home">Header</a>
+        <a href="#about">About</a>
+        <a href="#projects">Menu</a>
+        <a href="#contact">Contacts</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="guest-btn" class="icon-btn" title="Greeting">👤 Guest</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">🌙</button>
+        <button id="menu-toggle" class="hamburger" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <span class="badge">Authentic Kapampangan Cuisine</span>
+          <h1>Manyaman a Pamangan.<br><span>Masayang Alala.</span></h1>
+          <p>
+            Welcome to Mon's Kapampangan Kitchen. Enjoy the heritage dishes of Pampanga, cooked from family recipes and served the way we do at home.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore Our Menu →</a>
+            <a href="#about" class="btn btn-outline">Discover Our Story</a>
+          </div>
+          <div class="hero-divider"></div>
+          <p class="hero-sub" id="hero-greeting">Mekeni, mangan tana! Welcome to our table!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Background</span>
+          <h2>About Our Restaurant</h2>
+          <p>Good food, Kapampangan hospitality, and the dishes we grew up with.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image">
+            <div class="food-img about-img" data-emoji="🍽️"><img src="images/feast.jpg" data-fallback="https://kapampanganku.com/v3/wp-content/uploads/2019/08/sisig-pampanga.jpg" referrerpolicy="no-referrer" alt="Sizzling Kapampangan sisig" loading="lazy"></div>
+          </div>
+          <div class="about-text">
+            <h3>A Taste of Pampanga in Every Bite</h3>
+            <p>
+              Mon's Kapampangan Kitchen was founded in Mabalacat City to celebrate the title of the Culinary Capital of the Philippines. We bring traditional heirloom flavors to your table with a fresh, welcoming dining experience.
+            </p>
+            <p>
+              Our story started with a simple Kapampangan belief: great food brings family together. From sizzling Angeles-style sisig to slow-cooked fiesta favorites, every plate is cooked with pride.
+            </p>
+
+            <div class="mission-vision">
+              <div class="mv-card">
+                <h4>Our Mission</h4>
+                <p>To serve authentic, generous, and quality Kapampangan meals while giving every guest a warm dining experience.</p>
+              </div>
+              <div class="mv-card">
+                <h4>Our Vision</h4>
+                <p>To be Pampanga's most loved homegrown kitchen known for heritage flavors, friendly service, and local pride.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED FOODS SECTION -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">House Specialties</span>
+          <h2>Our Featured Kapampangan Foods</h2>
+          <p>Signature dishes from Pampanga, freshly cooked and made to satisfy your cravings.</p>
+        </div>
+
+        <div class="featured-grid">
+          <article class="food-card featured">
+            <div class="food-img " data-emoji="🐖"><img src="images/sisig.jpg" data-fallback="https://kapampanganku.com/v3/wp-content/uploads/2019/08/sisig-pampanga.jpg" referrerpolicy="no-referrer" alt="Sizzling Pork Sisig" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Best Seller</span>
+              <h3>Sizzling Pork Sisig</h3>
+              <p>Crispy chopped pork cheek and belly with calamansi, red onions, and siling labuyo on a sizzling plate.</p>
+              <div class="card-footer">
+                <span class="price">₱220</span>
+                <button class="btn btn-sm order-btn" data-name="Sizzling Pork Sisig" data-price="220">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card featured">
+            <div class="food-img " data-emoji="🍛"><img src="images/bringhe.jpg" data-fallback="https://thequirinokitchen.com/wp-content/uploads/2023/12/TheQuirinoKitchenBringhePhotoWatermarkDec2023-768x1024.jpg" referrerpolicy="no-referrer" alt="Special Bringhe" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Fiesta Classic</span>
+              <h3>Special Bringhe</h3>
+              <p>Kapampangan fiesta sticky rice with coconut milk, turmeric, chicken, and chorizo.</p>
+              <div class="card-footer">
+                <span class="price">₱260</span>
+                <button class="btn btn-sm order-btn" data-name="Special Bringhe" data-price="260">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card featured">
+            <div class="food-img " data-emoji="🥜"><img src="images/kare-kare.jpg" data-fallback="https://www.manilaspoon.com/wp-content/uploads/2024/02/KareKare2-1.jpg" referrerpolicy="no-referrer" alt="Kare-Kareng Baka" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Chef's Choice</span>
+              <h3>Kare-Kareng Baka</h3>
+              <p>Tender beef oxtail and vegetables in rich peanut sauce, served with sautéed bagoong.</p>
+              <div class="card-footer">
+                <span class="price">₱320</span>
+                <button class="btn btn-sm order-btn" data-name="Kare-Kareng Baka" data-price="320">Order</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL MENU / PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Full Menu</span>
+          <h2>Explore Our Kapampangan Menu</h2>
+          <p>Filter by category and click Order on any dish to place a quick order.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Menu</button>
+          <button class="filter-btn" data-filter="ulam">Main Ulams</button>
+          <button class="filter-btn" data-filter="merienda">Merienda & Rice</button>
+          <button class="filter-btn" data-filter="kakanin">Kakanin & Desserts</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+        </div>
+
+        <!-- Menu Grid (12 Items) -->
+        <div class="menu-grid" id="menu-grid">
+          <article class="food-card menu-item" data-category="ulam">
+            <div class="food-img " data-emoji="🐖"><img src="images/sisig.jpg" data-fallback="https://kapampanganku.com/v3/wp-content/uploads/2019/08/sisig-pampanga.jpg" referrerpolicy="no-referrer" alt="Sizzling Pork Sisig" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Main Ulam</span>
+              <h3>Sizzling Pork Sisig</h3>
+              <p>Crispy chopped pork cheek and belly with calamansi, red onions, and siling labuyo on a sizzling plate.</p>
+              <div class="card-footer">
+                <span class="price">₱220</span>
+                <button class="btn btn-sm order-btn" data-name="Sizzling Pork Sisig" data-price="220">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="ulam">
+            <div class="food-img " data-emoji="🥜"><img src="images/kare-kare.jpg" data-fallback="https://www.manilaspoon.com/wp-content/uploads/2024/02/KareKare2-1.jpg" referrerpolicy="no-referrer" alt="Kare-Kareng Baka" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Main Ulam</span>
+              <h3>Kare-Kareng Baka</h3>
+              <p>Tender beef oxtail and vegetables in rich peanut sauce, served with sautéed bagoong.</p>
+              <div class="card-footer">
+                <span class="price">₱320</span>
+                <button class="btn btn-sm order-btn" data-name="Kare-Kareng Baka" data-price="320">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="ulam">
+            <div class="food-img " data-emoji="🥓"><img src="images/begukan.jpg" data-fallback="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPrNhGT6kEscV5ncpmTbgwZDvk8aCA5wqDYpZOOUmqjWezV7aWzi8OBFWq&amp;s=10" referrerpolicy="no-referrer" alt="Begukan Babi (Binagoongan)" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Main Ulam</span>
+              <h3>Begukan Babi (Binagoongan)</h3>
+              <p>Crispy pork belly chunks simmered in shrimp paste, tomatoes, and vinegar.</p>
+              <div class="card-footer">
+                <span class="price">₱235</span>
+                <button class="btn btn-sm order-btn" data-name="Begukan Babi" data-price="235">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="ulam">
+            <div class="food-img " data-emoji="🍲"><img src="images/bulanglang.jpg" data-fallback="https://i.pinimg.com/474x/d6/fc/e3/d6fce358814792eceef32d95be12ab04.jpg" referrerpolicy="no-referrer" alt="Bulanglang Kapampangan" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Main Ulam</span>
+              <h3>Bulanglang Kapampangan</h3>
+              <p>Savory pork soup soured with ripe guavas (bayabas), taro, and fresh kangkong.</p>
+              <div class="card-footer">
+                <span class="price">₱245</span>
+                <button class="btn btn-sm order-btn" data-name="Bulanglang Kapampangan" data-price="245">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="merienda">
+            <div class="food-img " data-emoji="🍛"><img src="images/bringhe.jpg" data-fallback="https://thequirinokitchen.com/wp-content/uploads/2023/12/TheQuirinoKitchenBringhePhotoWatermarkDec2023-768x1024.jpg" referrerpolicy="no-referrer" alt="Special Bringhe" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Merienda & Rice</span>
+              <h3>Special Bringhe</h3>
+              <p>Kapampangan fiesta sticky rice with coconut milk, turmeric, chicken, and chorizo.</p>
+              <div class="card-footer">
+                <span class="price">₱260</span>
+                <button class="btn btn-sm order-btn" data-name="Special Bringhe" data-price="260">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="merienda">
+            <div class="food-img " data-emoji="🍳"><img src="images/pindang.jpg" data-fallback="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6UJWmQOV5VfxS-j2g8t-Xam0Hhm5amPFtzpABnS_oNSQRzgn98o_VlfE&amp;s=10" referrerpolicy="no-referrer" alt="Pindang Damulag Silog" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Merienda & Rice</span>
+              <h3>Pindang Damulag Silog</h3>
+              <p>Sweet-cured Kapampangan carabeef tocino with garlic fried rice and fried egg.</p>
+              <div class="card-footer">
+                <span class="price">₱175</span>
+                <button class="btn btn-sm order-btn" data-name="Pindang Damulag Silog" data-price="175">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="merienda">
+            <div class="food-img " data-emoji="🍜"><img src="images/luglug.jpg" data-fallback="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrawZ3PmbkAOUzSvR2V9YDtCr2eyT3MkJAQmlS1VZl5kYn-u9-aiBZGio&amp;s=10" referrerpolicy="no-referrer" alt="Pancit Luglug" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Merienda & Rice</span>
+              <h3>Pancit Luglug</h3>
+              <p>Thick rice noodles in rich shrimp-annatto sauce topped with chicharon, tinapa flakes, and egg.</p>
+              <div class="card-footer">
+                <span class="price">₱145</span>
+                <button class="btn btn-sm order-btn" data-name="Pancit Luglug" data-price="145">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="kakanin">
+            <div class="food-img " data-emoji="🥥"><img src="images/tibok.jpg" data-fallback="https://assets.delish.ph/wp-content/uploads/2026/03/TIBOK-TIBOK_3.webp" referrerpolicy="no-referrer" alt="Tibok-Tibok" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Kakanin</span>
+              <h3>Tibok-Tibok</h3>
+              <p>Silky carabao milk pudding topped with golden toasted coconut curds (latik).</p>
+              <div class="card-footer">
+                <span class="price">₱110</span>
+                <button class="btn btn-sm order-btn" data-name="Tibok-Tibok" data-price="110">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="kakanin">
+            <div class="food-img " data-emoji="🍬"><img src="images/turrones.jpg" data-fallback="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi2JepL4Je5JjU6kgrbW6d4kAgjeF9tHEQvifEhT_p0DOqK6xLpXJJs2g&amp;s=10" referrerpolicy="no-referrer" alt="Turrones de Casoy" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Dessert</span>
+              <h3>Turrones de Casoy</h3>
+              <p>Kapampangan cashew nougat wrapped in wafer paper, sweet and chewy.</p>
+              <div class="card-footer">
+                <span class="price">₱120</span>
+                <button class="btn btn-sm order-btn" data-name="Turrones de Casoy" data-price="120">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="kakanin">
+            <div class="food-img " data-emoji="🍮"><img src="images/tocino-cielo.jpg" data-fallback="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ0IX0FufJ5bCQBfBJ4i-lpkGDEpus1mfp68V0PO5odKsdPQFJiAYOr_I&amp;s=10" referrerpolicy="no-referrer" alt="Tocino del Cielo" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Dessert</span>
+              <h3>Tocino del Cielo</h3>
+              <p>Bite-sized, melt-in-your-mouth egg yolk custard glazed in rich caramel.</p>
+              <div class="card-footer">
+                <span class="price">₱95</span>
+                <button class="btn btn-sm order-btn" data-name="Tocino del Cielo" data-price="95">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="drinks">
+            <div class="food-img " data-emoji="🍋"><img src="images/calamansi.jpg" data-fallback="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSYMHJkDA4LCLwh7HRNu8dUM6PqkewM5P9vG_wwlv0WiA6AmqyzIbyhro&amp;s=10" referrerpolicy="no-referrer" alt="Calamansi Honey Cooler" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Drink</span>
+              <h3>Calamansi Honey Cooler</h3>
+              <p>Freshly squeezed calamansi blended with honey and crushed ice.</p>
+              <div class="card-footer">
+                <span class="price">₱65</span>
+                <button class="btn btn-sm order-btn" data-name="Calamansi Honey Cooler" data-price="65">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card menu-item" data-category="drinks">
+            <div class="food-img " data-emoji="🥤"><img src="images/gulaman.jpg" data-fallback="https://scontent.fcrk1-1.fna.fbcdn.net/v/t39.30808-6/556404580_1200882582082279_4843019958154033878_n.jpg?stp=dst-jpg_tt6&amp;cstp=mx1080x1350&amp;ctp=s1080x1350&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=127cfc&amp;_nc_eui2=AeFa_n3NXD6wr6uDmlva8T92jwmBkM29wkqPCYGQzb3CSnT9kjCEowiEFXygGZ7oQgOdblWxHTjGDxBe5kEcZwsp&amp;_nc_ohc=2QFMC1v-MakQ7kNvwHmG0Kj&amp;_nc_oc=AdrQnIHf7mxH7bVPKA25BUxH-bCpGqFKvZayafd6dsj7tYTjZmVVzdwsV_zoYflBLAo&amp;_nc_zt=23&amp;_nc_ht=scontent.fcrk1-1.fna&amp;_nc_gid=KNS5RDFZzcXVi4EBV2qq7A&amp;_nc_ss=7b3a8&amp;oh=00_AQVHXN6BfnhoofiJY3JYtf_Bbi7vCQCKqJLCaXm5u-T0QA&amp;oe=6B240A10" referrerpolicy="no-referrer" alt="Classic Sago't Gulaman" loading="lazy"></div>
+            <div class="card-body">
+              <span class="category-pill">Drink</span>
+              <h3>Classic Sago't Gulaman</h3>
+              <p>Chilled brown sugar arnibal drink with chewy tapioca pearls and gelatin cubes.</p>
+              <div class="card-footer">
+                <span class="price">₱55</span>
+                <button class="btn btn-sm order-btn" data-name="Classic Sago't Gulaman" data-price="55">Order</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="menu-count" id="menu-count">Showing all 12 Kapampangan menu items</p>
+
+        <!-- PROMO BANNER -->
+        <div class="promo-banner">
+          <div>
+            <span class="badge">Special Offer</span>
+            <h3>Kapampangan Fiesta Bundle!</h3>
+            <p>Celebrating with family? Get 10% off on dine-in or pickup orders worth ₱1,000 or more.</p>
+          </div>
+          <a href="#contact" class="btn btn-primary">Reserve Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Visit & Inquire</span>
+          <h2>Get In Touch</h2>
+          <p>Have questions or planning a family gathering? Send us a message!</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Contact Information</h3>
+            <div class="info-item">
+              <strong>Phone Number</strong>
+              <p><a href="tel:+639171234567">+63 917 123 4567</a></p>
+            </div>
+            <div class="info-item">
+              <strong>Email Address</strong>
+              <p><a href="mailto:monskapampangankitchen@gmail.com">monskapampangankitchen@gmail.com</a></p>
+            </div>
+            <div class="info-item">
+              <strong>Location</strong>
+              <p><a href="https://www.google.com/maps/search/?api=1&query=McArthur+Highway+Dau+Mabalacat+Pampanga" target="_blank" rel="noopener">McArthur Highway, Dau, Mabalacat City, Pampanga 2010</a></p>
+            </div>
+            <div class="info-item">
+              <strong>Opening Hours</strong>
+              <p>Monday to Sunday | 10:00 AM to 9:00 PM</p>
+            </div>
+            <div class="info-item">
+              <strong>Facebook</strong>
+              <p><a href="https://facebook.com/" target="_blank" rel="noopener">facebook.com/monskapampangankitchen</a></p>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <h3>Send Us a Message</h3>
+            <input type="text" id="sender-name" placeholder="Your Full Name" required>
+            <input type="email" id="sender-email" placeholder="Your Email Address" required>
+            <textarea id="sender-msg" rows="4" placeholder="Your inquiry or table reservation details..." required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="contact-feedback" class="feedback-msg"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-content">
+      <div>
+        <h3>🍲 Mon's Kapampangan Kitchen</h3>
+        <p>Manyaman a Pamangan. Masayang Alala. Proudly Pampanga.</p>
+      </div>
+      <p class="copyright">&copy; 2026 Mon's Kapampangan Kitchen. All Rights Reserved.<br>Website by Richmond Christian D. Jaculbia &bull; Photos from their respective owners &amp; Wikimedia Commons</p>
+    </div>
+  </footer>
+
+    <!-- SIGN IN / SIGN UP MODAL (opens from the Guest button) -->
+  <div id="auth-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <div class="modal-content">
+      <button class="close-modal" id="close-auth-modal" aria-label="Close">&times;</button>
+      <p class="auth-logo">🍲 Mon's <span>Kitchen</span></p>
+      <h2 id="auth-title" class="center-text">Welcome Back!</h2>
+      <p class="modal-subtitle center-text" id="auth-subtitle">Sign in and enjoy the taste of home.</p>
+      <form id="auth-form">
+        <input type="text" id="auth-name" placeholder="Your name" class="auth-input hidden">
+        <input type="email" id="auth-email" placeholder="Email address" class="auth-input" required>
+        <input type="password" id="auth-password" placeholder="Password" class="auth-input" required minlength="4">
+        <button type="submit" class="btn btn-primary full-width" id="auth-submit">Sign In</button>
+      </form>
+      <p class="auth-switch center-text"><span id="auth-switch-text">Don't have an account?</span> <a href="#" id="auth-switch-link">Sign Up</a></p>
+      <button class="btn guest-continue full-width" id="continue-guest">Continue as Guest</button>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE ORDER MODAL -->
+  <div id="order-modal" class="modal">
+    <div class="modal-content">
+      <button class="close-modal" id="close-order-modal">&times;</button>
+      <h2>Place Your Order</h2>
+      <p class="modal-subtitle">Selected dish: <strong id="modal-dish-name">Dish Name</strong></p>
+
+      <div class="modal-row">
+        <label for="order-qty">Quantity:</label>
+        <input type="number" id="order-qty" value="1" min="1" max="20">
+      </div>
+
+      <div class="modal-row">
+        <label>Order Type:</label>
+        <div class="order-types">
+          <label><input type="radio" name="order-type" value="Dine In" checked> Dine In</label>
+          <label><input type="radio" name="order-type" value="Take Out"> Take Out</label>
+          <label><input type="radio" name="order-type" value="Pick Up"> Pick Up</label>
+        </div>
+      </div>
+
+      <div class="modal-total">
+        Total: <strong id="modal-total-price">₱0</strong>
+      </div>
+
+      <button id="confirm-order-btn" class="btn btn-primary full-width">Confirm Order</button>
+    </div>
+  </div>
+
+  <!-- ORDER CONFIRMATION MODAL -->
+  <div id="confirm-modal" class="modal">
+    <div class="modal-content center-text">
+      <button class="close-modal" id="close-confirm-modal">&times;</button>
+      <div class="success-icon">✅</div>
+      <h2>Order Confirmed!</h2>
+      <p class="order-number" id="order-ref">Order #MK-0000</p>
+      <p id="order-summary-text">Dakal a salamat! Your food is being prepared.</p>
+      <div class="modal-actions">
+        <button id="done-btn" class="btn btn-primary">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
